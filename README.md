@@ -4,7 +4,6 @@
 "01" — ABOUT ME
 
 ┌──(eror403㉿parrot)-[~]
-
 └─$ whoami
 
 > Cybersecurity Enthusiast
