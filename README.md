@@ -40,7 +40,9 @@ Development| Git & GitHub
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/OLLAMA-7C3AED?style=flat-square&logo=ollama&logoColor=white"/>
 <img src="https://img.shields.io/badge/BURP_SUITE-F59E0B?style=flat-square&logo=burpsuite&logoColor=black"/>
-<img src="https://img.shields.io/badge/METASPLOIT-334155?style=flat-square&logo=metasploit&logoColor=white"/></div>---
+<img src="https://img.shields.io/badge/METASPLOIT-334155?style=flat-square&logo=metasploit&logoColor=white"/></div>
+
+<hr />
 
 04 / SECURITY TOOLKIT
 
