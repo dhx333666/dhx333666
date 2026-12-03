@@ -1,4 +1,4 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003b20,100:00ff66&height=180&section=header&text=/-eror403&fontSize=55&fontColor=00ff66&fontAlignY=38&desc=CYBERSECURITY%20%7C%20LINUX%20%7C%20LOCAL%20AI&descAlignY=60&descSize=13" width="100%"/><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=500&lines=Cybersecurity+Enthusiast;Parrot+Security+OS;Python+%7C+Automation+%7C+Local+AI;Explore.+Build.+Secure."/><br/><img src="https://img.shields.io/badge/OS-PARROT_SECURITY-00ff66?style=for-the-badge&logo=linux&logoColor=black"/>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003b20,100:00ff66&height=180&section=header&text=/-eror403&fontSize=55&fontColor=00ff66&fontAlignY=38&desc=CYBERSECURITY%20%7C%20LINUX%20%7C%20LOCAL%20AI&descAlignY=60&descSize=13" width="100%"/><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=500&lines=Parrot+Security+OS;Cybersecurity+Enthusiast;Python+%7C+Automation+%7C+Local+AI;Explore.+Build.+Secure."/><br/><img src="https://img.shields.io/badge/OS-PARROT_SECURITY-00ff66?style=for-the-badge&logo=linux&logoColor=black"/>
 <img src="https://img.shields.io/badge/IDENTITY-eror403-111111?style=for-the-badge&color=00ff66"/></div>01 / ABOUT ME
 
 USER        : eror403
@@ -31,23 +31,23 @@ Interested in exploring operating systems, understanding security mechanisms, de
 <img src="https://img.shields.io/badge/BURP_SUITE-FF6633?style=flat-square"/>
 <img src="https://img.shields.io/badge/METASPLOIT-333333?style=flat-square"/></div>04 / SECURITY TOOLKIT
 
-Parrot Security OS
+PARROT SECURITY OS
 
 Primary Linux security environment.
 
-Burp Suite
+BURP SUITE
 
 Web application security analysis and testing.
 
-Metasploit Framework
+METASPLOIT FRAMEWORK
 
 Penetration testing and security research.
 
-Python
+PYTHON
 
 Scripting, automation, and custom tools.
 
-Git & GitHub
+GIT & GITHUB
 
 Version control and development projects.
 
@@ -80,10 +80,10 @@ Experimenting with local language models, AI assistants, Python integration, and
 - SECURE — Improve digital security.
 - EVOLVE — Never stop learning.
 
-<div align="center"><br/>"/-eror403"
+<br/><div align="center">"/-eror403"
 
 THINK · EXPLORE · BUILD · SECURE
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00ff66?style=for-the-badge&logo=linux&logoColor=black"/><br/><br/>
+<br/><img src="https://img.shields.io/badge/SYSTEM-ONLINE-00ff66?style=for-the-badge&logo=linux&logoColor=black"/><br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff66,50:003b20,100:050505&height=100&section=footer" width="100%"/></div>
