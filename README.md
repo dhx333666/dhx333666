@@ -15,7 +15,7 @@ Interested in exploring operating systems, understanding security mechanisms, de
 
 My focus is on learning how systems work, analyzing technologies, building useful tools, and exploring the possibilities of local artificial intelligence.
 
----
+<hr />
 
 02 / SYSTEM ENVIRONMENT
 
@@ -28,7 +28,7 @@ Web Security| Burp Suite
 Security Framework| Metasploit
 Development| Git & GitHub
 
----
+<hr />
 
 03 / TECHNOLOGY STACK
 
@@ -62,7 +62,7 @@ Git & GitHub
 
 Version control and software development projects.
 
----
+<hr />
 
 05 / LOCAL AI LAB
 
@@ -79,7 +79,7 @@ Experimenting with local language models, AI assistants, Python integration, and
 
 Developing an independent local AI environment focused on privacy, customization, and experimentation.
 
----
+<hr />
 
 06 / GITHUB ANALYTICS
 
@@ -103,7 +103,7 @@ BUILD| Create something useful.
 SECURE| Improve digital security.
 EVOLVE| Never stop learning.
 
----
+<hr />
 
 <div align="center"><br/>"/-eror403"
 
