@@ -1,5 +1,7 @@
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B16,40:064E3B,75:164E63,100:312E81&height=190&section=header&text=/-eror403&fontSize=56&fontColor=00E5A0&fontAlignY=38&desc=CYBERSECURITY%20%7C%20LINUX%20%7C%20LOCAL%20AI&descAlignY=60&descSize=13" width="100%"/><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Parrot+Security+OS;Cybersecurity+Enthusiast;Python+%7C+Automation+%7C+Local+AI;Explore.+Build.+Secure."/><br/><img src="https://img.shields.io/badge/OPERATING_SYSTEM-PARROT_SECURITY-00C853?style=for-the-badge&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/IDENTITY-eror403-312E81?style=for-the-badge&logo=github&logoColor=white"/></div>---
+<img src="https://img.shields.io/badge/IDENTITY-eror403-312E81?style=for-the-badge&logo=github&logoColor=white"/></div> 
+
+<hr />
 
 01 / ABOUT ME
 
@@ -92,7 +94,9 @@ Developing an independent local AI environment focused on privacy, customization
 </a><br/><br/>
 
 <img src="https://img.shields.io/badge/GITHUB-EXPLORER-161B22?style=flat-square&logo=github&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/DEVELOPMENT-ACTIVE-064E3B?style=flat-square&logo=git&logoColor=00E5A0"/></div>---
+<img src="https://img.shields.io/badge/DEVELOPMENT-ACTIVE-064E3B?style=flat-square&logo=git&logoColor=00E5A0"/></div>
+
+<hr />
 
 07 / SYSTEM PHILOSOPHY
 
